@@ -80,22 +80,13 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R               &kp T                                                   &kp Y        &kp U  &lt 5 I    &kp O    &kp P
+&kp Q             &kp W         &kp E         &kp R               &kp T                                                   &kp Y        &kp U  &lt 4 I    &kp O    &kp P
 &mt LEFT_ALT A    &kp S         &kp D         &kp F               &kp G          &kp LS(LC(NUMBER_4))      &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
 &mt LEFT_SHIFT Z  &kp X         &kp C         &kp V               &kp B          &kp COLON                 &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 5 INT_MUHENKAN  &kp BACKSPACE  &lt 2 INT_HENKAN          &kp SPACE      &lt 3 ENTER                             &kp TAB
+&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 4 INT_MUHENKAN  &kp BACKSPACE  &lt 1 INT_HENKAN          &kp SPACE      &lt 2 ENTER                             &kp TAB
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
-        };
-
-        FUNCTION {
-            bindings = <
-&kp F1   &kp F2   &kp F3   &kp F4   &kp F5                        &kp F6   &kp F7   &kp F8   &kp F9   &kp F10
-&kp F11  &kp F12  &kp F13  &kp F14  &kp F15  &trans      &kp F13  &kp F16  &kp F17  &kp F18  &kp F19  &kp F20
-&trans   &trans   &trans   &trans   &trans   &trans      &trans   &trans   &trans   &trans   &trans   &trans
-&trans   &trans   &trans   &trans   &trans   &trans      &trans   &trans                              &trans
-            >;
         };
 
         SIGN {
