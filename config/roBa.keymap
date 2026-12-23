@@ -1,6 +1,7 @@
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/outputs.h>
 #include <dt-bindings/zmk/pointing.h>
 
 &mt {
@@ -80,10 +81,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R               &kp T                                                   &kp Y        &kp U  &lt 3 I    &kp O    &kp P
-&mt LEFT_ALT A    &kp S         &kp D         &kp F               &kp G          &kp LS(LC(NUMBER_4))      &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V               &kp B          &mo 1                     &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 3 INT_MUHENKAN  &kp BACKSPACE  &lt 2 INT_HENKAN          &kp SPACE      &lt 1 ENTER                             &kp TAB
+&kp Q             &kp W         &kp E         &kp R               &kp T                                               &kp Y        &kp U  &lt 3 I    &kp O    &kp P
+&mt LEFT_ALT A    &kp S         &kp D         &kp F               &kp G          &kp F20               &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
+&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V               &kp B          &mo 1                 &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
+&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 3 INT_MUHENKAN  &kp BACKSPACE  &lt 2 INT_HENKAN      &kp SPACE      &lt 1 ENTER                             &kp TAB
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
@@ -111,10 +112,10 @@
 
         NUM {
             bindings = <
-&bt BT_SEL 3  &trans          &kp UP_ARROW    &trans           &trans                              &kp INT_YEN   &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans
-&trans        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans              &trans  &kp MINUS     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
-&bt BT_SEL 2  &trans          &trans          &trans           &trans  &bt BT_CLR_ALL      &trans  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans
-&bt BT_SEL 1  &trans          &trans          &trans           &trans  &trans              &trans  &trans                                                  &trans
+&bt BT_SEL 3  &trans          &kp UP_ARROW    &trans           &trans                            &kp INT_YEN   &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans
+&trans        &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans            &trans  &kp MINUS     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
+&bt BT_SEL 2  &trans          &trans          &trans           &trans  &out OUT_TOG      &trans  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans
+&bt BT_SEL 1  &trans          &trans          &trans           &trans  &trans            &trans  &trans                                                  &trans
             >;
         };
     };
