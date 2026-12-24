@@ -32,27 +32,7 @@
 
         tab {
             bindings = <&kp TAB>;
-            key-positions = <11 12>;
-        };
-
-        shift_tab {
-            bindings = <&kp LS(TAB)>;
-            key-positions = <12 13>;
-        };
-
-        muhennkann {
-            bindings = <&to_layer_0 INT_MUHENKAN>;
-            key-positions = <11 10>;
-        };
-
-        double_quotation {
-            bindings = <&kp DOUBLE_QUOTES>;
-            key-positions = <20 21>;
-        };
-
-        eq {
-            bindings = <&kp EQUAL>;
-            key-positions = <24 25>;
+            key-positions = <42 33>;
         };
     };
 
@@ -81,10 +61,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E         &kp R               &kp T                                               &kp Y        &kp U  &lt 3 I    &kp O    &kp P
-&mt LEFT_ALT A    &kp S         &kp D         &kp F               &kp G          &kp F20               &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
-&mt LEFT_SHIFT Z  &kp X         &kp C         &kp V               &kp B          &mo 1                 &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
-&kp LCTRL         &kp LEFT_WIN  &kp LEFT_ALT  &lt 3 INT_MUHENKAN  &kp BACKSPACE  &lt 2 INT_HENKAN      &kp SPACE      &lt 1 ENTER                             &kp TAB
+&kp Q             &kp W         &kp E             &kp R               &kp T                                               &kp Y        &kp U  &lt 3 I    &kp O    &kp P
+&mt LEFT_WIN A    &kp S         &kp D             &kp F               &kp G          &kp F20               &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
+&mt LEFT_SHIFT Z  &kp X         &kp C             &kp V               &kp B          &mo 1                 &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
+&kp LEFT_SHIFT    &kp LEFT_ALT  &kp LEFT_CONTROL  &lt 3 INT_MUHENKAN  &kp BACKSPACE  &lt 2 INT_HENKAN      &kp SPACE      &lt 1 ENTER                             &kp ESCAPE
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
