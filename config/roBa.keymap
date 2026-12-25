@@ -10,8 +10,10 @@
 };
 
 &trackball {
-    automouse-layer = <4>;
-    scroll-layers = <5>;
+    // Do not automatically enter the new scroll layer.
+    automouse-layer = <0>;
+    // Scroll conversion is handled by the right-side input listener.
+    scroll-layers = <255>;
 
     // arrows {
     //     layers = <3>;
@@ -62,7 +64,7 @@
         default_layer {
             bindings = <
 &kp Q             &kp W         &kp E             &kp R               &kp T                                               &kp Y        &kp U  &lt 3 I    &kp O    &kp P
-&mt LEFT_WIN A    &kp S         &kp D             &kp F               &kp G          &kp F20               &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
+&mt LEFT_WIN A    &kp S         &kp D             &kp F               &kp G          &lt 4 F20               &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
 &mt LEFT_SHIFT Z  &kp X         &kp C             &kp V               &kp B          &mo 1                 &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
 &kp LEFT_SHIFT    &kp LEFT_ALT  &kp LEFT_CONTROL  &lt 3 INT_MUHENKAN  &kp BACKSPACE  &lt 2 INT_HENKAN      &kp SPACE      &lt 1 ENTER                             &kp ESCAPE
             >;
@@ -96,6 +98,15 @@
 &bt BT_SEL 1  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans            &trans  &kp MINUS     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
 &bt BT_SEL 2  &trans          &trans          &trans           &trans  &out OUT_TOG      &trans  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans
 &bt BT_SEL 0  &trans          &trans          &trans           &trans  &trans            &trans  &trans                                                  &trans
+            >;
+        };
+        // Hold the left encoder's push switch to scroll; tap still sends F20.
+        SCROLL {
+            bindings = <
+&trans &trans &trans &trans &trans                         &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans    &trans        &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans    &trans        &trans &trans &trans &trans &trans
+&trans &trans &trans &trans &trans &trans    &trans &trans                             &trans
             >;
         };
     };
