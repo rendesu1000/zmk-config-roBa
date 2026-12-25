@@ -97,10 +97,10 @@
 
         NUM {
             bindings = <
-&out OUT_USB  &trans          &kp UP_ARROW    &trans           &trans                            &kp INT_YEN   &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans
-&bt BT_SEL 1  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans  &trans            &trans  &kp MINUS     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
-&bt BT_SEL 2  &trans          &trans          &trans           &trans  &out OUT_TOG      &trans  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans
-&bt BT_SEL 0  &trans          &trans          &trans           &trans  &trans            &trans  &trans                                                  &trans
+&out OUT_USB  &trans          &kp UP_ARROW  &trans          &trans                                    &kp INT_YEN   &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans
+&bt BT_SEL 1  &kp LEFT_ARROW  &kp DOWN      &kp LEFT_ARROW  &kp RIGHT_ARROW  &trans           &trans  &kp MINUS     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans
+&bt BT_SEL 2  &trans          &kp HOME      &kp END         &kp LS(HOME)     &kp LS(END)      &trans  &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans
+&bt BT_SEL 0  &trans          &trans        &trans          &kp DEL          &trans           &trans  &trans                                                  &trans
             >;
         };
 
