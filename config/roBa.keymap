@@ -11,8 +11,11 @@
 
 &trackball {
     // Do not automatically enter the new scroll layer.
+
     automouse-layer = <0>;
+
     // Scroll conversion is handled by the right-side input listener.
+
     scroll-layers = <255>;
 
     // arrows {
@@ -63,10 +66,10 @@
 
         default_layer {
             bindings = <
-&kp Q             &kp W         &kp E             &kp R               &kp T                                               &kp Y        &kp U  &lt 3 I    &kp O    &kp P
-&mt LEFT_WIN A    &kp S         &kp D             &kp F               &kp G          &kp F20               &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
-&mt LEFT_SHIFT Z  &kp X         &kp C             &kp V               &kp B          &mo 1                 &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
-&kp LEFT_SHIFT    &kp LEFT_ALT  &kp LEFT_CONTROL  &lt 3 INT_MUHENKAN  &lt 4 BACKSPACE  &lt 2 INT_HENKAN      &kp SPACE      &lt 1 ENTER                             &kp ESCAPE
+&kp Q             &kp W               &kp E           &kp R             &kp T                                                 &kp Y        &kp U  &lt 3 I    &kp O    &kp P
+&mt LEFT_WIN A    &kp S               &kp D           &kp F             &kp G            &kp F20               &kp MINUS      &kp H        &kp J  &kp K      &kp L    &kp SLASH
+&mt LEFT_SHIFT Z  &kp X               &kp C           &kp V             &kp B            &mo 1                 &kp SEMICOLON  &kp N        &kp M  &kp COMMA  &kp DOT  &kp PERIOD
+&kp LEFT_ALT      &lt 3 INT_MUHENKAN  &kp LEFT_SHIFT  &kp LEFT_CONTROL  &lt 4 BACKSPACE  &lt 2 INT_HENKAN      &kp SPACE      &lt 1 ENTER                             &kp ESCAPE
             >;
 
             sensor-bindings = <&inc_dec_kp PG_UP PAGE_DOWN>;
@@ -100,13 +103,15 @@
 &bt BT_SEL 0  &trans          &trans          &trans           &trans  &trans            &trans  &trans                                                  &trans
             >;
         };
+
         // Hold Backspace to scroll; tap still sends Backspace.
+
         SCROLL {
             bindings = <
-&trans &trans &trans &trans &trans                         &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans    &trans        &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans    &trans        &trans &trans &trans &trans &trans
-&trans &trans &trans &trans &trans &trans    &trans &trans                             &trans
+&trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
         };
     };
